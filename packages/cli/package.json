@@ -1,0 +1,15 @@
+{
+  "name": "@apilens/cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "apilens": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.17"
+  }
+}

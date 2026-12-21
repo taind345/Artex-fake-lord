@@ -1,0 +1,25 @@
+{
+  "name": "api-lens",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "packages/server",
+    "packages/cli",
+    "packages/web"
+  ],
+  "scripts": {
+    "build": "npm run build -w @apilens/shared && npm run build -w @apilens/server && npm run build -w @apilens/cli && npm run build -w @apilens/web",
+    "typecheck": "npm run typecheck -w @apilens/shared && npm run typecheck -w @apilens/server && npm run typecheck -w @apilens/cli && npm run typecheck -w @apilens/web",
+    "dev:server": "npm run dev -w @apilens/server",
+    "dev:web": "npm run dev -w @apilens/web",
+    "start": "node packages/server/dist/index.js",
+    "mcp": "node packages/server/dist/mcp-stdio.js",
+    "cli": "node packages/cli/dist/index.js",
+    "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File setup-shortcut.ps1"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
